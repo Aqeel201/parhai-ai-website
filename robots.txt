@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aqeel201.github.io/parhai-ai-website/sitemap.xml

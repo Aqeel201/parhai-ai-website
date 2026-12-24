@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><defs>
+ <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B7A4B"/><stop offset=".55" stop-color="#0E9F6E"/><stop offset="1" stop-color="#0EA5A4"/></linearGradient>
+ <radialGradient id="pglow" cx="512" cy="360" r="330" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFF6C9" stop-opacity=".75"/><stop offset=".35" stop-color="#FFFFFF" stop-opacity=".28"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+ <linearGradient id="pstar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1A8"/><stop offset="1" stop-color="#FFB703"/></linearGradient>
+ <linearGradient id="ppageL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EAFBF4"/></linearGradient>
+ <linearGradient id="ppageR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D8F6EC"/></linearGradient>
+ <linearGradient id="pbeam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+</defs><rect width="1024" height="1024" rx="228" fill="url(#pbg)"/><rect width="1024" height="1024" rx="228" fill="url(#pglow)" opacity=".0"/>
+ <circle cx="512" cy="360" r="330" fill="url(#pglow)"/>
+ <path d="M474 560 L550 560 L640 250 L384 250 Z" fill="url(#pbeam)" opacity=".55"/>
+ <path d="M196 722 L196 752 C320 724 432 736 512 800 C592 736 704 724 828 752 L828 722 C704 694 592 706 512 770 C432 706 320 694 196 722Z" fill="#BDEFDD"/>
+ <path d="M512 770 C432 706 320 694 196 722 L196 478 C320 450 432 462 512 532 Z" fill="url(#ppageL)"/>
+ <path d="M512 770 C592 706 704 694 828 722 L828 478 C704 450 592 462 512 532 Z" fill="url(#ppageR)"/>
+ <path d="M512 532 L512 770" stroke="#9FDFC8" stroke-width="6"/>
+ <g stroke="#B8EBD9" stroke-width="10" stroke-linecap="round" fill="none">
+  <path d="M256 548 C330 534 400 540 456 572"/><path d="M256 606 C330 592 400 598 456 630"/><path d="M256 664 C330 650 400 656 456 688"/>
+  <path d="M768 548 C694 534 624 540 568 572"/><path d="M768 606 C694 592 624 598 568 630"/><path d="M768 664 C694 650 624 656 568 688"/>
+ </g>
+ <path d="M512 162 Q538.88 303.12 680 330 Q538.88 356.88 512 498 Q485.12 356.88 344 330 Q485.12 303.12 512 162Z" fill="url(#pstar)"/>
+ <path d="M684 168 Q691.36 206.64 730 214 Q691.36 221.36 684 260 Q676.64 221.36 638 214 Q676.64 206.64 684 168Z" fill="url(#pstar)"/>
+ <path d="M352 206 Q356.8 231.2 382 236 Q356.8 240.8 352 266 Q347.2 240.8 322 236 Q347.2 231.2 352 206Z" fill="url(#pstar)"/>
+ <circle cx="560" cy="500" r="9" fill="#FFE58A"/><circle cx="468" cy="478" r="7" fill="#FFE58A" opacity=".9"/><circle cx="604" cy="430" r="6" fill="#FFF1A8" opacity=".8"/>
+</svg>
