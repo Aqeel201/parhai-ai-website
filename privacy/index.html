@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy | Parhai AI</title>
-<meta name="description" content="Parhai AI privacy policy: what we collect, how AI processes your questions, photos deleted after 30 days, and we never sell your data.">
+<meta name="description" content="Parhai AI privacy policy: what we collect, how AI processes your questions, question photos not stored, and we never sell your data.">
 <meta name="keywords" content="mdcat preparation, ecat preparation, entry test, past paper mcqs, mock test, nust net, nts, university study help, bs calculus, css mcqs, ppsc, ai tutor pakistan, urdu">
 <meta name="author" content="Aqeel Ahmed">
 <meta name="robots" content="index,follow">
@@ -14,7 +14,7 @@
 <meta property="og:site_name" content="Parhai AI">
 <meta property="og:locale" content="en_PK">
 <meta property="og:title" content="Privacy Policy | Parhai AI">
-<meta property="og:description" content="Parhai AI privacy policy: what we collect, how AI processes your questions, photos deleted after 30 days, and we never sell your data.">
+<meta property="og:description" content="Parhai AI privacy policy: what we collect, how AI processes your questions, question photos not stored, and we never sell your data.">
 <meta property="og:url" content="https://aqeel201.github.io/parhai-ai-website/privacy/">
 <meta property="og:image" content="https://aqeel201.github.io/parhai-ai-website/assets/img/og-feature-graphic.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="Parhai AI logo and tagline Har sawal, asaan jawab, with two app screens on a green background">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Privacy Policy | Parhai AI">
-<meta name="twitter:description" content="Parhai AI privacy policy: what we collect, how AI processes your questions, photos deleted after 30 days, and we never sell your data.">
+<meta name="twitter:description" content="Parhai AI privacy policy: what we collect, how AI processes your questions, question photos not stored, and we never sell your data.">
 <meta name="twitter:image" content="https://aqeel201.github.io/parhai-ai-website/assets/img/og-feature-graphic.jpg">
 <meta name="twitter:image:alt" content="Parhai AI: Har sawal, asaan jawab">
 <link rel="icon" href="../favicon.ico" sizes="48x48">
@@ -54,7 +54,7 @@
 <div class="legal-hero"><div class="wrap"><h1>Privacy policy</h1><p>How Parhai AI handles your data. Effective 2026-12-25.</p></div></div>
 <article class="legal">
 <p><strong>Effective date:</strong> 2026-12-25. This policy explains what the Parhai AI Android app and this website collect, why, and what you control. We keep it simple and honest.</p>
-<div class="khulasa"><p><strong>Khulasa:</strong> Hum aapka data kabhi nahi bechte. Sawal ki photos 30 din baad khud delete ho jati hain. Aapke sawal AI provider (Google Gemini) process karta hai, is liye sawal mein apna naam, phone number ya CNIC na daalein. Account kabhi bhi delete kar sakte hain.</p></div>
+<div class="khulasa"><p><strong>Khulasa:</strong> Hum aapka data kabhi nahi bechte. Sawal ki photos hamare server par save nahi hoti. Aapke sawal AI provider (Cloudflare Workers AI) process karta hai, is liye sawal mein apna naam, phone number ya CNIC na daalein. Account kabhi bhi delete kar sakte hain.</p></div>
 <h2>1. Who we are</h2>
 <p>Parhai AI is made by Aqeel Ahmed, an independent developer in Skardu, Gilgit-Baltistan, Pakistan. Contact: <a href="mailto:aqeelah633@gmail.com">aqeelah633@gmail.com</a>.</p>
 <h2>2. Who can use Parhai AI</h2>
@@ -63,17 +63,19 @@
 <ul>
 <li><strong>Account details:</strong> your name, email address and date of birth (to confirm you are 18+).</li>
 <li><strong>Study settings:</strong> your level, exam or degree, subjects and preferred explanation style.</li>
-<li><strong>Your questions:</strong> the text you type or speak and the photos you take of questions, plus the answers and chats.</li>
+<li><strong>Your questions:</strong> the text you type or speak and the photos you take of questions, plus the answers and chats. These are sent to the AI to get your answer; your history of questions and answers is saved on your phone, not on our server.</li>
+<li><strong>Usage counts:</strong> how many AI questions your account (or, when signed out, your device's network address in scrambled form) asked today, to apply the free daily limit.</li>
 <li><strong>App activity:</strong> quiz and mock test results, flashcards, streaks and progress by topic.</li>
 <li><strong>Payments (when Pro launches):</strong> handled by Google Play. We never see your card number.</li>
 </ul>
 <p>We do <strong>not</strong> ask for your phone number, contacts or location.</p>
 <h2>4. How your questions are processed by AI</h2>
-<p>To answer a question, we send the question text or the cropped photo to an AI provider. Our main provider is Google Gemini. If it is busy, a backup AI provider may process the question instead. We do not send your name, email or age with the question.</p>
-<p>On the free tier of the Gemini API, Google may use what is sent to improve its products, and human reviewers may read it. <strong>So please never include personal information</strong> in a question or photo: no name, phone number, CNIC, address, ID cards or faces. Crop photos to the question only.</p>
+<p>To answer a question, our server (which runs on Cloudflare) sends the question text or the cropped photo to our AI provider, <strong>Cloudflare Workers AI</strong>. The answer is written by open AI models hosted by Cloudflare: Google's Gemma 4, or Mistral Small if the first is busy. Before sending, the server removes names, phone numbers, emails and CNIC numbers it finds in the text. We do not send your name, email or age with the question.</p>
+<p>Cloudflare states that Workers AI does not keep questions or answers after the request is done and does not use them to train AI models (<a href="https://developers.cloudflare.com/workers-ai/platform/data-usage/" rel="noopener">Cloudflare Workers AI data usage</a>). Our server does not save your questions or photos either. AI can still make mistakes, so every live answer is labelled “AI answer – check it yourself”. <strong>Please never include personal information</strong> in a question or photo: no name, phone number, CNIC, address, ID cards or faces. Crop photos to the question only.</p>
 <h2>5. How long we keep data</h2>
 <ul>
-<li>Question photos are <strong>deleted automatically after 30 days</strong>.</li>
+<li>Question text and photos are <strong>not stored on our server</strong>; they are discarded once the answer is sent. Your question history stays on your phone until you clear it.</li>
+<li>Daily usage counts are kept for a short time to apply the free limit.</li>
 <li>Account details, settings, answers you saved and progress are kept while your account is open.</li>
 <li>When you delete your account, we delete your account data. Some records may stay in backups for a short time before they are overwritten.</li>
 </ul>
